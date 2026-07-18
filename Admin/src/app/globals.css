@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #1B5E20;
+  --secondary-color: #2E7D32;
+  --accent-color: #D4A017;
+  --background-color: #F3F4F6; /* Gray-100 slate */
+  --card-background: #FFFFFF;
+  --border-color: #E5E7EB;
+  --text-primary: #111827;
+  --text-secondary: #4B5563;
+}
+
+@theme {
+  --color-primary: var(--primary-color);
+  --color-secondary: var(--secondary-color);
+  --color-accent: var(--accent-color);
+  --color-bg-custom: var(--background-color);
+  --color-card-custom: var(--card-background);
+  --color-border-custom: var(--border-color);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Sidebar styling helpers */
+.admin-sidebar {
+  background-color: #111827; /* Dark charcoal */
+  color: #F3F4F6;
+}
+
+.table-row-hover:hover {
+  background-color: #F9FAFB;
+}

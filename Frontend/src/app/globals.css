@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #1B5E20; /* Indian Agribusiness Forest Green Accent */
+  --secondary-color: #2E7D32;
+  --accent-color: #C5A059; /* Balanced Muted Gold Accent */
+  --success-color: #1B5E20;
+  --warning-color: #D4A017;
+  --danger-color: #B22222;
+  --background-color: #F8F9FA; /* Premium Light Off-White Page Background */
+  --card-background: #FFFFFF;
+  --border-color: #E2E8F0;
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+}
+
+@theme {
+  --color-primary: var(--primary-color);
+  --color-secondary: var(--secondary-color);
+  --color-accent: var(--accent-color);
+  --color-success: var(--success-color);
+  --color-warning: var(--warning-color);
+  --color-danger: var(--danger-color);
+  --color-bg-custom: var(--background-color);
+  --color-card-custom: var(--card-background);
+  --color-border-custom: var(--border-color);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Premium Card Shadows & Transition Animations */
+.premium-shadow {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+}
+
+.premium-card {
+  background-color: #ffffff;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px -8px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+  border-color: #CBD5E1;
+}
+
+/* Glassmorphism Sticky Header Style */
+.glass-header {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Smooth Scroll behaviors */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Input Focus States */
+.input-premium {
+  width: 100%;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background-color: #FFFFFF;
+  color: #1E293B;
+  transition: all 0.2s ease-in-out;
+}
+
+.input-premium:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(27, 94, 32, 0.15);
+}
