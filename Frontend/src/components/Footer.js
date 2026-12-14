@@ -77,11 +77,24 @@ export default function Footer() {
       </div>
 
       {/* Footer Bottom Accent */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-semibold text-slate-400">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-200 flex flex-col lg:flex-row justify-between items-center gap-4 text-xs font-semibold text-slate-500 text-center">
         <p>© {new Date().getFullYear()} Ultra Tractor. All rights reserved.</p>
-        <p className="flex items-center gap-1 text-[10px]">
-          Designed with <Heart className="w-3 h-3 text-danger fill-current" /> for India\'s farming communities.
+        <p className="flex items-center gap-1 text-[10px] text-slate-400">
+          Designed with <Heart className="w-3 h-3 text-danger fill-current" /> for India's farming communities.
         </p>
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <Link href="/privacy" className="hover:text-primary transition-colors">
+            Privacy
+          </Link>
+          <span className="text-slate-300" aria-hidden="true">|</span>
+          <Link href="/terms" className="hover:text-primary transition-colors">
+            Terms
+          </Link>
+          <span className="text-slate-300" aria-hidden="true">|</span>
+          <span>
+            Developed by <span className="text-primary font-bold">VastoraTech</span>
+          </span>
+        </div>
       </div>
     </footer>
   );
